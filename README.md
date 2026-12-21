@@ -49,8 +49,7 @@ Final training RMSE: 0.496 kW. The test error stays close to the training error,
 | ![Training error](training_error.png) | ![Membership functions](mf_plot.png) |
 | ANFIS training error by epoch | Learned membership functions for relative compactness |
 | ![Surface](surface_plot.png) | ![Predicted vs actual](predicted_vs_actual.png) |
-| Heating load surface: wall area × glazing area | Test-set predictions vs actual values |
-
+| Heating load surface: wall area × glazing area (other inputs held at mid-range, so values outside the 6–43 kW data range are extrapolation) | Test-set predictions vs actual values |
 ## How to run
 
 Requirements: MATLAB with **Fuzzy Logic Toolbox** and **Statistics and Machine Learning Toolbox**.
