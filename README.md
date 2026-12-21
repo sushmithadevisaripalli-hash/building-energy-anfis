@@ -4,7 +4,7 @@ Predicts a building's **heating load (kW)** from 8 design parameters using a Sug
 
 **Result:** on buildings it never saw during training, ANFIS reaches a **test RMSE of 0.71 kW (R² = 0.995)**, **75% lower error** than a linear regression baseline (2.85 kW).
 
-![GUI](figures/gui.png)
+![GUI](gui.png)
 
 ## Results (held-out 30% test set, 230 buildings)
 
@@ -15,7 +15,7 @@ Predicts a building's **heating load (kW)** from 8 design parameters using a Sug
 
 Final training RMSE: 0.496 kW. The test error stays close to the training error, so the model generalizes rather than memorizing the training data.
 
-![Predicted vs actual](figures/predicted_vs_actual.png)
+![Predicted vs actual](predicted_vs_actual.png)
 
 ## Data
 
@@ -46,9 +46,9 @@ Final training RMSE: 0.496 kW. The test error stays close to the training error,
 
 | | |
 |---|---|
-| ![Training error](figures/training_error.png) | ![Membership functions](figures/mf_plot.png) |
+| ![Training error](training_error.png) | ![Membership functions](mf_plot.png) |
 | ANFIS training error by epoch | Learned membership functions for relative compactness |
-| ![Surface](figures/surface_plot.png) | ![Predicted vs actual](figures/predicted_vs_actual.png) |
+| ![Surface](surface_plot.png) | ![Predicted vs actual](predicted_vs_actual.png) |
 | Heating load surface: wall area × glazing area | Test-set predictions vs actual values |
 
 ## How to run
