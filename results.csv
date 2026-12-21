@@ -1,0 +1,4 @@
+Model,Test_RMSE_kW,Test_MAE_kW,Test_R2
+Linear regression,2.853,2.082,0.917
+Initial fuzzy model,320706.368,208658.534,-1045870905.843
+ANFIS (trained),0.708,0.527,0.995
